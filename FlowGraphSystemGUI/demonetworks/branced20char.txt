@@ -1,0 +1,30 @@
+20
+s
+t
+s A 3 4 5
+s B 5 6 7
+A D 1 2 3
+A E 1 2 3
+B E 2 3 4
+B C 1 2 3
+B F 0 1 2
+C G 1 2 3
+D G 1 2 3
+E H 4 5 6
+F H 0 1 2
+G I 1 2 3
+G J 1 2 3
+H J 2 3 4
+H K 2 3 4
+I L 1 2 3
+J L 2 3 4
+J M 1 2 3
+K M 2 3 4
+L N 4 5 6
+M N 4 5 6
+N O 3 4 5
+N P 5 6 7
+O Q 3 4 5
+P R 5 6 7
+Q t 3 4 5
+R t 5 6 7
