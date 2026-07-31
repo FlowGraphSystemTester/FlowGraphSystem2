@@ -92,6 +92,10 @@ s 2 1 2 3
 
 ## User Guide
 
+![Main Window](images/main-window.png)
+
+*Figure 1. Main application window.*
+
 ### Menu Buttons
 
 The application can be controlled using the buttons available in the menu panel. Their functions are described below:
@@ -117,11 +121,19 @@ Once a valid graph has been loaded, it is displayed in the application's main pa
 * **Red edge** - Invalid flow.
 * **Edge label** - Displays, from left to right, the lower bound, current flow, and capacity.
 
+![Graph Legend](images/graph-legend.png)
+
+*Figure 2. Graph Legend.*
+
 ### Graph Editing
 
 To enter editing mode, click the **Edit** button in the menu. A table containing all graph edges will be displayed. For each edge, you can modify the source vertex, destination vertex, lower bound, upper capacity, and current flow value. Edges can also be added or removed. The network source and sink can also be changed.
 
 After completing the modifications, click **Edit** again to exit editing mode. If the modified graph is valid, it will be redrawn. Otherwise, an error message will be displayed, and the graph must be corrected.
+
+![Main Window Edit Mode](images/main-window-edit-mode.png)
+
+*Figure 3. Main window in Edit Mode.*
 
 ## System Validation
 
